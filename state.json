@@ -1,11 +1,11 @@
 {
-  "check_time": "2026-12-04T08:08:29Z",
+  "check_time": "2026-12-04T21:10:28Z",
   "target": "ByShiNo/tvbox-selfheal",
   "target_workflow": "heal.yml",
   "max_age_hours": 20.0,
   "has_token": true,
-  "last_run": "2026-12-04T01:08:01Z",
-  "age_hours": 7.01,
+  "last_run": "2026-12-04T13:53:25Z",
+  "age_hours": 7.28,
   "conclusion": "success",
   "status": "completed",
   "health": "HEALTHY"
